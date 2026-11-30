@@ -35,3 +35,5 @@ Shrink Go binaries with measured tradeoffs. Covers CLIs, daemons, libraries, plu
 - `scripts/compare-size-report.sh` -- Diff two artifacts
 
 `collect-build-context.sh` runs the analyzer over non-test files in `./...`. Analyzer exit status 3 means it completed and reported findings.
+
+Use Beads Rust (`br`) for issue tracking. Run `br where` to find the tracker and `br ready` to see available work.
